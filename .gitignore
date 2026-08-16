@@ -1,0 +1,25 @@
+# Big binaries and APKs
+*.apk
+*.idsig
+*.obb
+*.zip
+*.jar
+
+# Build and scratch artifacts
+build_scratch/
+GTA_DECOMPILED/
+KiraPhoneBackup/
+KiraPatch/
+KiraCheats-arm64/
+KiraCheats-v1.2-STABLE/
+com.rockstargames.gtasa/
+
+# Temporary and log files
+*.log
+*.txt
+*.keystore
+
+# Keep source and assets
+!src/
+!build_and_package.ps1
+!100SAVE/
